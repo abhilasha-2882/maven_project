@@ -1,0 +1,13 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
+<suite name="Test-Suite" >
+
+   <test name="Maven_Project" >
+      <parameter name="var1" value="10"></parameter>
+      <parameter name="var2" value="20"></parameter>
+      
+       <classes>  
+          <class name="com.qa.testData.LoginPageTest" />
+          <class name="com.qa.testData.HomePageTest" />
+       </classes>
+   </test>
+ </suite>
